@@ -17,64 +17,35 @@
   </div>
 </div>
 <hr class="divider">
-<p class="updated">Last updated: August 8, 2026</p>
-<p>This Privacy Policy explains how the mobile game <strong>Cat Evolution</strong> (package name <code>com.goethe47.catevolution</code>, developed by Goethe47, "we", "us") handles information when you use the app.</p>
+<p class="updated">Last updated: December 17, 2026</p>
+<p>This policy covers the Android game <strong>Cat Evolution</strong> (<code>com.goethe47.catevolution</code>), developed by Goethe47. This page describes version 1.0.14 (47). If you use the older Google Play release (version code 37), see its <a href="privacy-legacy-v37.html">version-specific privacy policy</a>, including its Google Play Games leaderboard.</p>
 
-<h2>1. Information We Collect</h2>
-<p>We do not operate our own backend servers. However, the app includes third-party SDKs that may collect and process information as described below.</p>
+<h2>1. Gameplay and on-device information</h2>
+<p>Goethe47 does not operate a gameplay server or require a game account. Version 1.0.14 stores your progress, local records, settings, and shelter state on the device. Shelter state includes virtual coins, cat care, adopted cats, and room items and upgrades. Virtual coins are in-game items, not money that can be withdrawn. This version does not use the Google Play Games SDK or submit scores to an online leaderboard. The app disables Android application backup.</p>
+<p>Gameplay instrumentation is not connected to a developer analytics service in this version. Development builds can write gameplay events to their local debug logs. This does not limit separate ad measurement or engine diagnostics, described below.</p>
+
+<h2>2. Age screen and advertising choices</h2>
+<p>The game uses its own neutral age screen before starting advertising. The selected age number is used temporarily on the device to determine an age group. It is not saved or sent to our advertising partners. The resulting group, source, check version and timestamp, and any applicable privacy choices are stored locally.</p>
 <ul>
-  <li><strong>Age-screen information</strong> — the app asks the player to select an age in a neutral age screen. The selected number is processed only temporarily in memory on the device to determine whether the player is in the protected under-18 group or the adult 18-plus group. The specific age is not saved, logged, or transmitted to Unity, LevelPlay, Unity Ads, Google Play Games, or our own servers. Only the resulting age category, the source and version of the check, and its completion timestamp are stored locally. The category is used only to select the appropriate advertising privacy configuration.</li>
-  <li><strong>Advertising and device data</strong> — Unity LevelPlay and Unity Ads may process advertising and other device identifiers, IP address, approximate location derived from IP, device and operating system information, app identifiers, ad impressions, ad clicks and other interactions with advertisements, diagnostics, fraud-prevention signals, and app usage information. The exact processing is limited by the player's derived age category and advertising choices as described below.</li>
-  <li><strong>Google Play Games data</strong> — Google Play Games Services may authenticate the player, process the player's gamer identity (including gamertag and avatar), provide the game with a stable player ID, and collect analytics and diagnostics needed to operate and improve the service. The game submits the player's high score to the Google Play Games leaderboard.</li>
-  <li><strong>Gameplay data</strong> — game progress, settings, and the local high score are stored on your device. Your high score may also be submitted to Google Play Games if authentication is available. We do not operate a server that receives or stores your gameplay progress.</li>
-  <li><strong>Crash logs, diagnostics, and app performance data</strong> — Unity's built-in Diagnostics service may collect crash reports, exception logs, Application Not Responding (ANR) information, technical telemetry, and other information about the app's performance and stability. This data is used to identify and fix crashes, errors, performance issues, and compatibility problems. Unity's Google Play Data Safety disclosure states that this diagnostic data is collected, is not shared with third parties, is not processed ephemerally, and is required while Diagnostics is enabled. Unity LevelPlay and Unity Ads separately process diagnostic information related to advertising as described above.</li>
+  <li><strong>Under 13 or unknown age:</strong> the game does not initialize its advertising SDK or show ads.</li>
+  <li><strong>Ages 13 to 17:</strong> the game permits contextual, non-personalized ads only. It sets age-restricted advertising signals and instructs the mediation SDK not to use device advertising identifiers for these players.</li>
+  <li><strong>Ages 18 and up:</strong> the game offers a choice of personalized or non-personalized ads. It does not enable personalized ads without an affirmative choice.</li>
 </ul>
+<p>The <strong>Ads &amp; Privacy</strong> screen lets you review choices, recheck your age group, and exercise the applicable sale/share opt-out. Non-personalized ads may still involve limited processing for delivery, frequency control, measurement, diagnostics, security, and fraud prevention. If age or privacy choices change after the advertising SDK has started, the game stops creating and loading new ads and applies the saved configuration before initialization on the next launch.</p>
 
-<h2>2. Third-Party Services</h2>
-<table>
-  <tr><th>Service</th><th>Purpose</th><th>Privacy Policy</th></tr>
-  <tr><td>Unity Diagnostics</td><td>Crash, exception, ANR, diagnostic, and performance reporting used to identify stability and compatibility problems</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity game player and app user privacy policy</a></td></tr>
-  <tr><td>Unity LevelPlay (mediation) / Unity Ads</td><td>Ad mediation and Unity Ads delivery: banner and interstitial advertising, measurement, frequency control, advertising diagnostics, security, and fraud prevention</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity game player and app user privacy policy</a></td></tr>
-  <tr><td>Google Play Games Services</td><td>Platform authentication and leaderboards</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></td></tr>
-</table>
-<p>Advertising providers may use advertising and device data for ad delivery, measurement, security and fraud prevention and, only for an adult who explicitly chooses it, personalized advertising. Google Play Games Services processes profile and leaderboard data according to Google's Privacy Policy.</p>
+<h2>3. Advertising providers and diagnostics</h2>
+<p>Version 1.0.14 uses Unity LevelPlay to mediate rewarded and interstitial ads, with Unity Ads integrated. Depending on the age group, privacy settings, and provider configuration, the advertising services may process IP address and approximate location, device or advertising identifiers, app and device information, interactions with ads, diagnostic information, and signals for fraud prevention and security. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity game player and app user privacy policy</a>.</p>
+<p>Unity engine diagnostics may process application performance and stability information, such as crash reports, errors, and related device or technical data. These diagnostics are separate from our gameplay instrumentation and from ad measurement. Legacy Unity Analytics and the legacy Unity Cloud Diagnostics reporting integration are not enabled in this version.</p>
 
-<h2>3. Neutral Age Screen and Ad Choices</h2>
-<p>Before any advertising SDK is initialized, Cat Evolution asks the player to select an age from 1 to 120. The selected number is used temporarily on the device to derive one of two advertising groups and is then cleared:</p>
-<ul>
-  <li><strong>Protected under 18</strong> — the personalized-ad choice is not offered. The app configures LevelPlay and Unity Ads for restricted, contextual, non-behavioral advertising, sets child-directed and non-behavioral advertising signals, configures LevelPlay to initialize only Families Self-Certified advertising SDKs for that user, and prevents the advertising SDK from accessing the Android Advertising ID for that user.</li>
-  <li><strong>Adult 18 plus</strong> — the player is asked to choose personalized or non-personalized advertising. Personalized advertising is enabled only after this explicit choice.</li>
-</ul>
-<p>Ads may still be shown when personalization is declined. Limited data may still be processed for contextual ad delivery, measurement, frequency capping, diagnostics, security, and fraud prevention. The in-game <strong>Ads &amp; Privacy</strong> screen allows every player to open this policy, use the applicable sale/share opt-out, and manually recheck their age category. Protected players do not see controls that enable personalization.</p>
-<p>For protected players, the app may request a new age check no more than once every 12 months, on a later normal launch. Adult players are not automatically asked again. The previously stored category remains in place until a valid new selection is confirmed.</p>
-<p>If an age recheck crosses between the protected and adult groups, any previous personalized-ad choice is cleared. An adult must make a new advertising choice; an older choice never becomes active automatically. If advertising has already initialized when age or privacy settings change, new ad creation and loading stop. The saved settings are fully applied before SDK initialization on the next game launch.</p>
-<p><strong>Residents of certain U.S. states</strong> may have the right to opt out of the sale or sharing of personal information for cross-context behavioral advertising. This control is available through the in-app <strong>Ads &amp; Privacy</strong> screen. Absence of an opt-out is not recorded as an affirmative permission to sell or share data.</p>
-<p>You can also manage Android advertising controls through Settings → Google → All services → Ads. Available options may vary by Android version and device manufacturer.</p>
+<h2>4. Google Play age signals and in-app reviews</h2>
+<p>On supported Google Play installations, the app may request an age signal from Google Play. Google Play controls availability and the sharing or verification interface. When a signal is available, the app keeps the lower bound of the age range in memory for the current session and uses it with the in-game age group to decide whether to make store links and review features available. The game does not save the signal or use it for advertising, analytics, marketing, or profiling, and does not send it to our advertising partners.</p>
+<p>If eligible, you may see a Google Play in-app review prompt. Google Play handles the rating or review you submit. The game does not receive the rating, the review text, or confirmation that a review was submitted. The app may store a local flag recording that it attempted to show the prompt. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-<h2>4. Data Retention</h2>
-<p>The specific selected age is not retained. The derived age category, age-check completion timestamp, advertising choices, game progress, and settings remain locally on the device until they are reset, the app's storage is cleared, or the app is uninstalled. Cat Evolution is configured not to participate in Android application backup and restore. Data processed by Unity Diagnostics, Unity LevelPlay, Unity Ads, and Google Play Games Services is retained and deleted according to their own policies linked above.</p>
+<h2>5. Retention, deletion, and your choices</h2>
+<p>You can delete the app's local data by clearing its storage or uninstalling it. This also deletes local progress and virtual items. Advertising, diagnostics, and review information processed by other providers is subject to their own policies and controls. Clearing the game does not delete reviews already submitted to Google Play or leaderboard data already submitted by the older version. Depending on where you live, you may have rights to access, correct, or delete personal information; use the providers' privacy controls or contact us below for help identifying the relevant provider.</p>
 
-<h2>5. Children's and Protected Players' Privacy</h2>
-<p>Cat Evolution is configured as a mixed-audience app. It uses a neutral age screen before advertising starts. Players classified in the protected under-18 group receive restricted, non-personalized advertising and the app sends the advertising platform signals intended to prevent use of the Android advertising identifier and behavioral advertising for those users. Players whose age category is unknown receive no advertising because the advertising SDK is not initialized until the age screen is completed.</p>
-<p>The under-18 threshold is a conservative product protection used by Cat Evolution. It does not state that every person aged 13–17 has the same legal status under every country's law.</p>
-
-<h2>6. Your Rights and Deleting Your Data</h2>
-<p>Depending on where you live, you may have rights to access, correct, or delete data held about you. Cat Evolution does not maintain user accounts or server-side gameplay profiles.</p>
-<ul>
-  <li>Local game, age-category, and privacy-choice data can be deleted by clearing the app's storage or uninstalling the app.</li>
-  <li>Google Play Games data, including leaderboard data, can be managed or deleted through your Google Play Games profile or Google Account controls.</li>
-  <li>Requests concerning advertising data may be submitted through the privacy request mechanisms provided by Unity and any applicable advertising partners.</li>
-</ul>
-<p>You may contact us using the email below if you need help identifying the appropriate provider.</p>
-
-<h2>7. Data Security</h2>
-<p>Cat Evolution does not transmit gameplay progress or the specific selected age to servers operated by Goethe47. Unity states that data collected through the Unity Ads SDK is encrypted in transit. Google Play Games data is processed according to Google's security and privacy practices. No method of electronic transmission or storage is completely secure.</p>
-
-<h2>8. Changes to This Policy</h2>
-<p>We may update this policy from time to time. Changes will be posted on this page with an updated "Last updated" date.</p>
-
-<h2>9. Contact Us</h2>
-<p>Questions about this policy? Email us at <a href="mailto:burteloffluther@gmail.com">burteloffluther@gmail.com</a>.</p>
+<h2>6. Changes and contact</h2>
+<p>We will post updates to this page. Questions about this policy? Email <a href="mailto:burteloffluther@gmail.com">burteloffluther@gmail.com</a>.</p>
 <footer>&copy; 2026 Goethe47 — Cat Evolution<br><a href="open-source-licenses.html">Open-source licenses</a></footer>
 </div>
 </body>
